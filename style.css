@@ -1,0 +1,201 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    text-align: right;
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+/* ------------------ Header Styles ------------------ */
+
+.app-header {
+    background-color: #007bff; /* اللون الأزرق الأساسي */
+    color: white;
+    padding: 20px 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo-placeholder {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.app-header h1 {
+    color: white;
+    font-size: 1.8em;
+    margin: 5px 0;
+}
+
+.logo-name, .logo-title {
+    margin: 2px 0;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.contact-info {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 0.95em;
+    transition: background-color 0.3s;
+}
+
+.contact-link i {
+    margin-left: 8px; /* مسافة بين الأيقونة والنص */
+}
+
+.contact-link.phone {
+    background-color: #28a745; /* أخضر للهاتف */
+}
+
+.contact-link.whatsapp {
+    background-color: #25d366; /* أخضر الواتساب */
+}
+
+.contact-link.phone:hover {
+    background-color: #1f8b37;
+}
+
+.contact-link.whatsapp:hover {
+    background-color: #1da84c;
+}
+
+/* ------------------ Search & Filter Styles ------------------ */
+
+.search-box {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px 40px 12px 15px; /* مساحة للأيقونة */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.search-box i {
+    position: absolute;
+    top: 50%;
+    left: 15px; /* الأيقونة على اليسار */
+    transform: translateY(-50%);
+    color: #666;
+}
+
+.category-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    background-color: #e9ecef;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.category-filter label {
+    font-weight: bold;
+    color: #333;
+    white-space: nowrap;
+}
+
+#categorySelect {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    flex-grow: 1;
+    min-width: 120px;
+    cursor: pointer;
+}
+
+/* ------------------ Product List Styles ------------------ */
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-name {
+    font-size: 1.25em;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 8px;
+    min-height: 40px; 
+}
+
+.product-desc {
+    font-size: 0.9em;
+    color: #6c757d;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    margin-top: auto; 
+}
+
+.price-chip {
+    background-color: #dc3545; /* اللون الأحمر للأسعار */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-align: center;
+    min-width: 150px; 
+}
+
+.price-label {
+    display: block;
+    font-size: 0.7em;
+    font-weight: normal;
+    opacity: 0.8;
+}
